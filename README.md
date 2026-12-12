@@ -24,6 +24,8 @@ Tested with 20 synthetic scenarios. Most errors are fixed; a few minor issues re
 ## Limitations
 Prototype using sample data only. Not used in production.
 
+All names and email addresses in this repository are fictitious.
+
 ## Screenshot
 <img width="1517" height="554" alt="results" src="https://github.com/user-attachments/assets/3c8f9c00-e91d-430f-ae7f-511f83f5795a" />
 
